@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Factorial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <div class="card">
+            <div class="icon">∑</div>
+            <h1>Factorial de un número</h1>
+            <p>Ingresa un número entero y calcula su factorial.</p>
+
+            <input type="number" id="numero"
+                   placeholder="Ejemplo: 5" min="0" step="1">
+
+            <button onclick="calcularFactorial()">
+                Calcular factorial
+            </button>
+
+            <div id="resultado" class="resultado">
+                El resultado aparecerá aquí
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
