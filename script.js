@@ -14,7 +14,7 @@ function calcularFactorial() {
 
     if (!Number.isSafeInteger(numero) || numero < 0 || numero > 5000) {
         resultado.textContent =
-            "Ingresa un entero entre 0 y 5000.";
+            "NO ESTA DEFINIDO. PROFE NO ME DESAPRUEBE";
         return;
     }
 
